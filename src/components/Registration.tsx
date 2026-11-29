@@ -74,7 +74,7 @@ function PathwayCard({ pathway, i }: { pathway: RegistrationPathway; i: number }
             <div className="flex flex-wrap items-end justify-between gap-2">
               <div>
                 <p className="text-[8px] font-bold tracking-[0.3em] text-mutedgrey uppercase">Registration Fee</p>
-                <p className="mt-1 font-serif text-[34px] leading-none font-semibold text-ivory">{pathway.fee}</p>
+                <div className="mt-1 flex flex-wrap items-baseline gap-x-2 gap-y-1"><p className="font-serif text-[34px] leading-none font-semibold text-ivory">{pathway.fee}</p>{pathway.originalFee && <><span className="text-[9px] font-bold tracking-[0.2em] text-emerald-200 uppercase">Flash Sale</span><span className="text-[16px] leading-none text-silver/70 line-through decoration-silver/70">{pathway.originalFee}</span></>}</div>
               </div>
               {pathway.feeNote && <p className="flex items-center gap-1.5 text-[10px] tracking-[0.08em] text-silver"><Clock3 className="h-3.5 w-3.5" />{pathway.feeNote}</p>}
             </div>
