@@ -47,7 +47,7 @@ export function ImportantInformation() {
                   <span key={p.id} className="flex items-baseline gap-3 text-[19px] sm:text-[21px]">
                     <span>{p.title}</span>
                     <span className="dotted-leader min-w-8 flex-1" aria-hidden="true" />
-                    <span className="font-semibold whitespace-nowrap">{p.fee}</span>
+                    <span className="flex items-baseline gap-2 whitespace-nowrap"><span className="font-semibold">{p.fee}</span>{p.originalFee && <span className="text-[13px] text-silver/70 line-through decoration-silver/70">{p.originalFee}</span>}</span>
                     <span className={`hidden text-[9px] font-sans font-bold tracking-[0.22em] uppercase sm:inline ${p.status === "open" ? "text-silver" : "text-mutedgrey"}`}>{p.statusLabel}</span>
                   </span>
                 ))}
