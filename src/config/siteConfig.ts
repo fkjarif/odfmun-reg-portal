@@ -46,6 +46,7 @@ export interface RegistrationPathway {
   title: string;
   description: string;
   fee: string | null;
+  originalFee?: string;
   feeNote?: string;
   status: RegistrationStatus;
   statusLabel: string;
@@ -63,7 +64,8 @@ export const registrationPathways: RegistrationPathway[] = [
     scriptWord: "Regular",
     title: "Regular Bird",
     description: "The principal pathway for delegates taking their seat at the conference table this December.",
-    fee: "BDT 2,550",
+    fee: "BDT 2,050",
+    originalFee: "BDT 2,550",
     status: "open",
     statusLabel: "Registration Open",
     cta: "REGISTER AS A DELEGATE",
@@ -166,7 +168,7 @@ export const faqs = [
   },
   {
     q: "How much does Regular Bird registration cost?",
-    a: "Regular Bird delegate registration costs BDT 2,550, and registration is currently open via the official Google Form.",
+    a: "Regular Bird delegate registration is currently available at the flash-sale price of BDT 2,050, reduced from BDT 2,550. Register via the official Google Form.",
   },
   {
     q: "How much does Campus Ambassador registration cost?",
