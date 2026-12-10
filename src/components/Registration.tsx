@@ -134,16 +134,9 @@ function AmbassadorCard({ pathway }: { pathway: RegistrationPathway }) {
             </div>
           </div>
 
-          <div className="mt-7 flex flex-col gap-5 border-t border-ivory/20 pt-6 sm:flex-row sm:items-end sm:justify-between">
-            <div>
-              <p className="text-[8px] font-bold tracking-[0.3em] text-silver/80 uppercase">Registration Fee</p>
-              <p className="mt-1 font-serif text-4xl leading-none font-semibold text-ivory">{pathway.fee}</p>
-            </div>
-            <a href={pathway.url!} target="_blank" rel="noopener noreferrer"
-              className="group/cta inline-flex items-center justify-center gap-2 bg-ivory px-7 py-4 text-[10px] font-bold tracking-[0.24em] text-oxblood uppercase transition-all duration-300 hover:bg-warmwhite hover:shadow-[0_12px_30px_rgba(0,0,0,0.45)]"
-              aria-label="Become a Campus Ambassador — opens the official Google Form in a new tab">
-              {pathway.cta} <ArrowUpRight className="h-4 w-4 transition-transform group-hover/cta:translate-x-0.5 group-hover/cta:-translate-y-0.5" />
-            </a>
+          <div className="mt-7 border-t border-ivory/20 pt-6">
+            <p className="font-serif text-2xl font-medium text-ivory sm:text-3xl">Applications Have Closed.</p>
+            <p className="mt-2 max-w-2xl text-[13px] leading-6 text-silver">Thank you to everyone who applied to become a Campus Ambassador for OMNIMUNC'26. We truly appreciate your enthusiasm and interest in being part of this journey.</p>
           </div>
         </div>
       </div>
@@ -162,7 +155,7 @@ export default function Registration() {
       <span className="text-outline pointer-events-none absolute left-0 top-16 select-none font-serif text-[18vw] font-bold leading-none" aria-hidden="true">MUNC</span>
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <SectionHeading id="registration-heading" eyebrow="Chapter II — Registration" title={<>Your Seat at the<br />Table <em className="font-light text-silver">Awaits.</em></>} script="Choose your pathway">
-          <p className="mt-5 text-sm leading-7 text-silver">Choose your pathway to OMNIMUNC'26. Every form below is an official Omni Diplomatic Forum Google Form and opens in a new tab.</p>
+          <p className="mt-5 text-sm leading-7 text-silver">Choose your pathway to OMNIMUNC'26. Where applications are open, the official Omni Diplomatic Forum form opens in a new tab.</p>
         </SectionHeading>
 
         {/* Pathway finder */}
