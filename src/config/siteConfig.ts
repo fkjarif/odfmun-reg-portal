@@ -36,7 +36,7 @@ export const siteConfig = {
   },
 };
 
-export type RegistrationStatus = "open" | "coming-soon";
+export type RegistrationStatus = "open" | "coming-soon" | "closed";
 
 export interface RegistrationPathway {
   id: string;
@@ -95,12 +95,13 @@ export const registrationPathways: RegistrationPathway[] = [
     category: "Ambassador Programme",
     scriptWord: "Campus",
     title: "Campus Ambassador",
-    description: "Represent OMNIMUNC'26 within your institution and bring your campus to the diplomatic table.",
-    fee: "BDT 2,050",
-    status: "open",
-    statusLabel: "Registration Open",
-    cta: "BECOME A CAMPUS AMBASSADOR",
-    url: "https://forms.gle/MkpL2gaHLFALEv788",
+    description: "The Campus Ambassador programme invited students to represent OMNIMUNC'26 within their institutions and bring their campuses to the diplomatic table.",
+    fee: null,
+    feeNote: "Applications for the Campus Ambassador programme have closed.",
+    status: "closed",
+    statusLabel: "Applications Closed",
+    cta: "APPLICATIONS CLOSED",
+    url: null,
     audience: "ambassador",
     audienceLabel: "For Ambassadors",
   },
@@ -172,11 +173,11 @@ export const faqs = [
   },
   {
     q: "How much does Campus Ambassador registration cost?",
-    a: "Campus Ambassador registration costs BDT 2,050, and registration is currently open via the official Google Form.",
+    a: "Applications for the OMNIMUNC'26 Campus Ambassador programme have closed. Thank you to everyone who applied.",
   },
   {
     q: "What are the Campus Ambassador incentives?",
-    a: "A Campus Ambassador who successfully brings at least 10 paid delegates through their referral receives a refund of their registration fee. Additionally, the Campus Ambassador with the highest number of referred paid delegates receives BDT 7,000 as the Top Ambassador Award.",
+    a: "A Campus Ambassador who successfully brought at least 10 paid delegates through their referral was eligible for a refund of their registration fee. The Campus Ambassador with the highest number of referred paid delegates receives BDT 7,000 as the Top Ambassador Award.",
   },
   {
     q: "How do I confirm my payment?",
