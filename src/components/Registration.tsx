@@ -154,8 +154,8 @@ export default function Registration() {
     <section id="registration" className="grain relative overflow-hidden bg-oxblood py-24 sm:py-32" aria-labelledby="registration-heading">
       <span className="text-outline pointer-events-none absolute left-0 top-16 select-none font-serif text-[18vw] font-bold leading-none" aria-hidden="true">MUNC</span>
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-        <SectionHeading id="registration-heading" eyebrow="Chapter II — Registration" title={<>Your Seat at the<br />Table <em className="font-light text-silver">Awaits.</em></>} script="Choose your pathway">
-          <p className="mt-5 text-sm leading-7 text-silver">Choose your pathway to OMNIMUNC'26. Where applications are open, the official Omni Diplomatic Forum form opens in a new tab.</p>
+        <SectionHeading id="registration-heading" eyebrow="Chapter II — Registration" title={<>Registration<br /><em className="font-light text-silver">Has Closed.</em></>} script="Thank you for being part of the journey">
+          <p className="mt-5 text-sm leading-7 text-silver">All registration and application windows for OMNIMUNC'26 have now closed. Thank you for your interest and support.</p>
         </SectionHeading>
 
         {/* Pathway finder */}
