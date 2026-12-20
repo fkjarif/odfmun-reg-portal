@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowUpRight, CalendarDays, CircleAlert, Landmark, MapPin, ShieldCheck, Users } from "lucide-react";
+import { ArrowUpRight, CalendarDays, CircleAlert, Landmark, MapPin, Users } from "lucide-react";
 import { registrationPathways, siteConfig } from "../config/siteConfig";
 import { SectionHeading } from "./shared";
 
@@ -29,7 +29,7 @@ export function ImportantInformation() {
               className="mt-8 flex gap-4 border border-wine-light/50 bg-burgundy/60 p-5">
               <CircleAlert className="h-5 w-5 shrink-0 text-silver" aria-hidden="true" />
               <p className="text-[12px] leading-6 text-ivory/85">
-                <span className="font-semibold text-ivory">A note on payments —</span> after registering and paying, every participant must complete the official Payment Confirmation form so their registration can be verified.
+                <span className="font-semibold text-ivory">A note on payments —</span> the registration and payment confirmation windows have now closed. Thank you to all participants.
               </p>
             </motion.div>
           </div>
@@ -50,16 +50,11 @@ export function ImportantInformation() {
                     <span className="whitespace-nowrap text-[9px] font-sans font-bold tracking-[0.16em] text-mutedgrey uppercase">{p.statusLabel}</span>
                   </span>
                 ))}
-                <span className="block pt-1 font-sans text-[11px] leading-5 tracking-[0.04em] text-mutedgrey">All delegate registration and board application windows are closed. The Payment Confirmation form remains available for participants who have already paid and still need to submit their confirmation.</span>
+                <span className="block pt-1 font-sans text-[11px] leading-5 tracking-[0.04em] text-mutedgrey">All delegate registration, board application and payment confirmation windows are now closed.</span>
               </span>
             </LedgerRow>
             <LedgerRow label="Payment Confirmation" last>
-              <span className="block">
-                <span className="flex items-start gap-2"><ShieldCheck className="mt-1 h-5 w-5 shrink-0 text-silver" aria-hidden="true" /><span>Once you have paid, submit the official confirmation form.</span></span>
-                <a href={siteConfig.paymentConfirmation.url} target="_blank" rel="noopener noreferrer" className="group mt-3 inline-flex items-center gap-2 font-sans text-[10px] font-bold tracking-[0.26em] text-ivory uppercase underline decoration-silver/50 underline-offset-4 transition-colors hover:decoration-ivory">
-                  Open Confirmation Form <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                </a>
-              </span>
+              <span className="text-silver">{siteConfig.paymentConfirmation.text}</span>
             </LedgerRow>
           </motion.dl>
         </div>
