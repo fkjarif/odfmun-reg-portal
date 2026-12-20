@@ -29,10 +29,10 @@ export const siteConfig = {
     embedUrl: "https://maps.google.com/maps?q=Uttara%20University%20Bangladesh&t=&z=14&ie=UTF8&iwloc=&output=embed",
   },
   paymentConfirmation: {
-    heading: "Already Paid?",
-    text: "Complete your payment confirmation using the official form.",
-    cta: "CONFIRM YOUR PAYMENT",
-    url: "https://forms.gle/5HDazDKswUx57W656",
+    heading: "Payment Confirmation Closed",
+    text: "The OMNIMUNC'26 payment confirmation window has now closed. Thank you to all participants.",
+    cta: "PAYMENT CONFIRMATION CLOSED",
+    url: null,
   },
 };
 
@@ -181,7 +181,7 @@ export const faqs = [
   },
   {
     q: "How do I confirm my payment?",
-    a: "After paying, complete the official Payment Confirmation form linked on this portal under “Already Paid?” so the organisers can verify and confirm your registration.",
+    a: "The OMNIMUNC'26 Payment Confirmation portal has now closed. Thank you to all participants for completing their registration and payment process.",
   },
   {
     q: "When will Late Bird registration open?",
