@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { ArrowUpRight, BadgeCheck, Clock3, Lock, ShieldCheck, Trophy } from "lucide-react";
+import { ArrowUpRight, BadgeCheck, Clock3, Lock, Trophy } from "lucide-react";
 import { campusAmbassadorIncentives, registrationPathways, siteConfig, type RegistrationPathway } from "../config/siteConfig";
 import { SectionHeading } from "./shared";
 import cardsHand from "../assets/cards-hand.jpg";
@@ -180,30 +180,15 @@ export default function Registration() {
           </AnimatePresence>
         </motion.div>
 
-        {/* Payment confirmation */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-60px" }} transition={{ duration: 0.8 }}
-          className="relative mt-6 overflow-hidden border border-ivory/25 bg-gradient-to-r from-wine via-burgundy to-charcoal p-7 sm:p-10"
-        >
-          <div className="halftone pointer-events-none absolute inset-0 opacity-25" aria-hidden="true" />
-          <div className="relative flex flex-col items-start gap-6 md:flex-row md:items-center md:justify-between">
-            <div className="flex items-start gap-5">
-              <span className="hidden h-14 w-14 shrink-0 items-center justify-center border border-ivory/40 sm:flex"><ShieldCheck className="h-6 w-6 text-ivory" aria-hidden="true" /></span>
-              <div>
-                <p className="font-script text-3xl text-silver">Already Paid?</p>
-                <h3 className="mt-1 font-serif text-3xl font-medium text-ivory sm:text-4xl">Confirm Your Payment</h3>
-                <p className="mt-2 max-w-lg text-[13px] leading-6 text-silver">{siteConfig.paymentConfirmation.text} This step is separate from registration — please complete it after paying so your place can be verified.</p>
-              </div>
-            </div>
-            <a href={siteConfig.paymentConfirmation.url} target="_blank" rel="noopener noreferrer"
-              className="group inline-flex shrink-0 items-center gap-2 bg-ivory px-8 py-4 text-[10px] font-bold tracking-[0.26em] text-oxblood uppercase transition-all duration-300 hover:bg-warmwhite hover:shadow-[0_14px_36px_rgba(0,0,0,0.5)]"
-              aria-label="Confirm your payment — opens the official payment confirmation form in a new tab">
-              {siteConfig.paymentConfirmation.cta} <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </a>
+        <div className="relative mt-6 overflow-hidden border border-ivory/20 bg-charcoal p-7 sm:p-9">
+          <div className="relative">
+            <p className="font-script text-3xl text-silver">Thank You</p>
+            <h3 className="mt-1 font-serif text-3xl font-medium text-ivory sm:text-4xl">{siteConfig.paymentConfirmation.heading}</h3>
+            <p className="mt-3 max-w-2xl text-[13px] leading-6 text-silver">{siteConfig.paymentConfirmation.text}</p>
           </div>
-        </motion.div>
+        </div>
 
-        <p className="mt-6 text-center text-[10px] tracking-[0.14em] text-mutedgrey">All registration &amp; confirmation forms are administered by the Omni Diplomatic Forum via Google Forms.</p>
+        <p className="mt-6 text-center text-[10px] tracking-[0.14em] text-mutedgrey">All OMNIMUNC'26 registration, application and payment confirmation windows have closed.</p>
       </div>
     </section>
   );
