@@ -14,13 +14,13 @@ function LedgerRow({ label, children, last = false }: { label: string; children:
 
 export function ImportantInformation() {
   const reduce = useReducedMotion();
-  const feeRows = registrationPathways.filter((p) => p.fee);
+  const feeRows = registrationPathways;
   return (
     <section id="information" className="relative overflow-hidden bg-ink py-24 sm:py-32" aria-labelledby="info-heading">
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <div className="grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <SectionHeading id="info-heading" align="left" eyebrow="Chapter III — The Ledger" title={<>Important<br /><em className="font-light text-silver">Information</em></>} script="Before you register" />
+            <SectionHeading id="info-heading" align="left" eyebrow="Chapter III — The Ledger" title={<>Important<br /><em className="font-light text-silver">Information</em></>} script="Registration has closed" />
             <motion.p initial={reduce ? false : { opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8, delay: 0.1 }}
               className="mt-7 max-w-md text-sm leading-7 text-silver">
               Everything officially confirmed for OMNIMUNC'26, recorded in one place. If a detail is not listed here, it has not yet been announced by the Omni Diplomatic Forum.
@@ -41,17 +41,16 @@ export function ImportantInformation() {
             <LedgerRow label="Dates"><span className="inline-flex items-center gap-2"><CalendarDays className="h-5 w-5 text-silver" aria-hidden="true" />{siteConfig.conference.datesShort}</span></LedgerRow>
             <LedgerRow label="Venue"><span className="inline-flex items-center gap-2"><Landmark className="h-5 w-5 text-silver" aria-hidden="true" />{siteConfig.conference.venue}, Bangladesh</span></LedgerRow>
             <LedgerRow label="Eligibility"><span className="inline-flex items-start gap-2"><Users className="mt-1 h-5 w-5 shrink-0 text-silver" aria-hidden="true" />{siteConfig.conference.eligibility}</span></LedgerRow>
-            <LedgerRow label="Fees at a Glance">
+            <LedgerRow label="Registration Status">
               <span className="block space-y-2.5">
                 {feeRows.map((p) => (
-                  <span key={p.id} className="flex items-baseline gap-3 text-[19px] sm:text-[21px]">
+                  <span key={p.id} className="flex items-baseline gap-3 text-[17px] sm:text-[19px]">
                     <span>{p.title}</span>
                     <span className="dotted-leader min-w-8 flex-1" aria-hidden="true" />
-                    <span className="flex items-baseline gap-2 whitespace-nowrap"><span className="font-semibold">{p.fee}</span>{p.originalFee && <span className="text-[13px] text-silver/70 line-through decoration-silver/70">{p.originalFee}</span>}</span>
-                    <span className={`hidden text-[9px] font-sans font-bold tracking-[0.22em] uppercase sm:inline ${p.status === "open" ? "text-silver" : "text-mutedgrey"}`}>{p.statusLabel}</span>
+                    <span className="whitespace-nowrap text-[9px] font-sans font-bold tracking-[0.16em] text-mutedgrey uppercase">{p.statusLabel}</span>
                   </span>
                 ))}
-                <span className="block pt-1 font-sans text-[11px] leading-5 tracking-[0.04em] text-mutedgrey">Executive Board &amp; Secretariat Board — see the official application forms for details.</span>
+                <span className="block pt-1 font-sans text-[11px] leading-5 tracking-[0.04em] text-mutedgrey">All delegate registration and board application windows are closed. The Payment Confirmation form remains available for participants who have already paid and still need to submit their confirmation.</span>
               </span>
             </LedgerRow>
             <LedgerRow label="Payment Confirmation" last>
